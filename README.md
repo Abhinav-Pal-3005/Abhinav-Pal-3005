@@ -22,6 +22,6 @@
 - Building web and productivity tools (including note-taking and OS-focused projects) while applying AI tools to improve coding speed and quality[span_3](start_span)[span_3](end_span)
 
 ## Connect With Me
-- **GitHub:** https://github.com/Abhinav-Pal-3005[span_4](start_span)[span_4](end_span)
-- **LinkedIn:** https://www.linkedin.com/in/abhinav-pal-5b8803430[span_5](start_span)[span_5](end_span)
-- **Email:** abhinavpal3005@gmail.com[span_6](start_span)[span_6](end_span)
+- **GitHub:** https://github.com/Abhinav-Pal-3005
+- **LinkedIn:** https://www.linkedin.com/in/abhinav-pal-5b8803430
+- **Email:** abhinavpal3005@gmail.com
