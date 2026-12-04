@@ -14,13 +14,12 @@
 | **Concepts** | File Systems, Process Management, REST APIs, Version Control, Web Development |
 
 ## Featured Projects
-- **[cse103-lab-LAB3](https://github.com/Abhinav-Pal-3005/cse103-lab-LAB3)** – Lab work for CSE103 LAB 3 covering GitHub collaboration workflows and Python API interaction[span_1](start_span)[span_1](end_span)
-- **[Money-Fire-Drill](https://github.com/Abhinav-Pal-3005/Money-Fire-Drill)** – Scam protection application built with TypeScript[span_2](start_span)[span_2](end_span)
+- **[cse103-lab-LAB3](https://github.com/Abhinav-Pal-3005/cse103-lab-LAB3)** – Lab work for CSE103 LAB 3 covering GitHub collaboration workflows and Python API interaction
+- **[Money-Fire-Drill](https://github.com/Abhinav-Pal-3005/Money-Fire-Drill)** – Scam protection application
 
 ## Currently Working On
 - First-year B.Tech CSE (CSE103) lab assignments, Linux & Git workflows, and Python scripts
-- Building web and productivity tools (including note-taking and OS-focused projects) while applying AI tools to improve coding speed and quality[span_3](start_span)[span_3](end_span)
-
+- Building web and productivity tools (including note-taking and OS-focused projects) while applying AI tools to improve coding speed and quality
 ## Connect With Me
 - **GitHub:** https://github.com/Abhinav-Pal-3005
 - **LinkedIn:** https://www.linkedin.com/in/abhinav-pal-5b8803430
