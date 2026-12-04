@@ -1,7 +1,7 @@
 # Hi, I am Abhinav Pal!
 
 ## About Me
-- B.Tech CSE Student at K.R. Mangalam University, Gurugram (2024–2028)
+- B.Tech CSE Student at K.R. Mangalam University, Gurugram (2026–2030)
 - Building hands-on skills in Python, Linux environments, shell scripting, and Git/GitHub workflows
 - Developing web interfaces with HTML, CSS, JavaScript, and TypeScript, and leveraging AI tools to streamline development and problem-solving
 
